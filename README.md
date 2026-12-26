@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi 👋, I'm C1all0
 
-<!--
-**GLASS20/GLASS20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### A self-taught developer from *東方*
 
-Here are some ideas to get you started:
+- 🏫 I'm currently studying at a high school.
+- ~~🌱 I'm currently learning **NOTHING**~~
+- ⚡ I'm interested in **Anime** **Comics** and **Games**!
+- 😄 I'm learning English and Japanese.
+- 🤔 I'm not バカ! ⑨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<a href="https://github.com/GLASS20" target="_blank"><img src="https://count.getloli.com/@Mystic-Light-Quest?theme=rule34&darkmode=0" alt="Moe Counter" height="80%" /></a>
